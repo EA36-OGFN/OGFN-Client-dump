@@ -123,6 +123,7 @@
 | 10.00-CL-7704164 | [download](https://mega.nz/file/e8h2mKzD#rgRsWkJFBB9zzjlR5KZQYfBLGE3m_KSeBYxHMa65u3c) |
 | 10.10-CL-7955722 | [download](https://mega.nz/file/moZVSLKD#8rWbMEDIyq8MxHAOlwgITf1m-4wADz_YAG7Zo7_QEjI) |
 | 10.20-CL-8456527 | [download](https://mega.nz/file/X1QRxQZb#o-_qaH7XmjXq4Ix4TZthGn-9jTF3ledn3fI6-n9C6IE) |
+| 10.30-CL-8569425 | [download](https://mega.nz/file/qkYUQLJL#HjlW714RNqPnthjI_GGMfqkA2BgURlKkaX0Nh8XGP9c) |
 
 
 
