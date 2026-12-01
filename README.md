@@ -127,13 +127,10 @@
 | 10.31-CL-8723043 | [download](https://mega.nz/file/uxZVmbDT#OY2kQ3iaa6rfCKz3ZuXs6SQjWno_c5gTxfstT0DNf18) |
 | 10.40-CL-9380822 | [download](https://mega.nz/file/3thBlYaL#zABnA8pB4wHy_0-A-khxlkmNAT1kzn58YrmFX4AfQqE) |
 
-
-
-
-
-
-
-
+# Season 11
+| Build | Download links |
+| :--- | :--- |
+| 11.00-CL-9562734 | [download](https://mega.nz/file/OwYnBJJL#VIAGpLbnEmicxQxZKO9mknWkskT_a4gyMSgxcYnZxMw) |
 
 
 
