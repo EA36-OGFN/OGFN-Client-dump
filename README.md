@@ -145,7 +145,7 @@
 # Season 12
 | Build | Download links |
 | :--- | :--- |
-| 12.00-CL-11586896 | [download](httpsmega.nzfileqrBCTYrT#p8WfxEPVNuWTgniKAt2z7BoJa8oqxodD9StsMeBTYxU) |
+| 12.00-CL-11586896 | [download](https://mega.nz/file/qrBCTYrT#p8WfxEPVNuWTgniKAt2z7BoJa8oqxodD9StsMeBTYxU) |
 
 
 
