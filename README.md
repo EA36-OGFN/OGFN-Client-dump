@@ -142,6 +142,12 @@
 | 11.40-CL-11039906 | [download](https://mega.nz/file/b75HVRaB#9lw7tzmFVAGQcXx-JRDr0bJVF_I0pMDKXLKSmXQNPag) |
 | 11.50-CL-11265652 | [download](https://mega.nz/file/jrISVb7Q#MzBelMHh3GsBT95f_mA7-M0GPTtyrqezI295TZjpfdE) |
 
+# Season 12
+| Build | Download links |
+| :--- | :--- |
+| 12.00-CL-11586896 | [download](httpsmega.nzfileqrBCTYrT#p8WfxEPVNuWTgniKAt2z7BoJa8oqxodD9StsMeBTYxU) |
+
+
 
 
 
