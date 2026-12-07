@@ -146,6 +146,8 @@
 | Build | Download links |
 | :--- | :--- |
 | 12.00-CL-11586896 | [download](https://mega.nz/file/qrBCTYrT#p8WfxEPVNuWTgniKAt2z7BoJa8oqxodD9StsMeBTYxU) |
+| 12.10-CL-11883027 | [download](https://mega.nz/file/P3BgCRBB#EXFfSWx6F9R-z7Q-x6LJg8EKCncUqv9LkSBiA0D7g2A) |
+
 
 
 
