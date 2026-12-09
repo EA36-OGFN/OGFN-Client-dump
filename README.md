@@ -148,7 +148,7 @@
 | 12.00-CL-11586896 | [download](https://mega.nz/file/qrBCTYrT#p8WfxEPVNuWTgniKAt2z7BoJa8oqxodD9StsMeBTYxU) |
 | 12.10-CL-11883027 | [download](https://mega.nz/file/P3BgCRBB#EXFfSWx6F9R-z7Q-x6LJg8EKCncUqv9LkSBiA0D7g2A) |
 | 12.20-CL-12170032 | anyone who has this version dm me |
-| 12.21-CL-12353830 | anyone who has this version dm me |
+| 12.21-CL-12353830 | [download](https://mega.nz/file/rnIxlApR#r2pVef0-aubG34IspK6CFcdoQXLAqu3vomsI3QDYhfE) |
 | 12.30-CL-12493283 | [download](https://mega.nz/file/G7B2CRRQ#ERYr0XxXiv4_RArCNqnIavwywXaBAqMJbWg9J3pg304) |
 | 12.30-CL-12624643 | [download](https://mega.nz/file/XjgnkSRD#N4BPNxPBMQ_dljZiHkracN0-qgTiyjVVh6WMrjo-OfA) |
 
