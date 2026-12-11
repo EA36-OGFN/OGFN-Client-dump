@@ -151,6 +151,8 @@
 | 12.21-CL-12353830 | [download](https://mega.nz/file/rnIxlApR#r2pVef0-aubG34IspK6CFcdoQXLAqu3vomsI3QDYhfE) |
 | 12.30-CL-12493283 | [download](https://mega.nz/file/G7B2CRRQ#ERYr0XxXiv4_RArCNqnIavwywXaBAqMJbWg9J3pg304) |
 | 12.30-CL-12624643 | [download](https://mega.nz/file/XjgnkSRD#N4BPNxPBMQ_dljZiHkracN0-qgTiyjVVh6WMrjo-OfA) |
+| 12.40-CL-12837456 | [download](https://mega.nz/file/GuJhjYIR#cjQxCatwSMo6RJgOnVEX673hZpT9YPRmvBKmBgLTrb0) |
+| 12.50-CL-13137020 | [download](https://mega.nz/file/fi4kQYSR#VRPjFlVoXL95rTpVOdIMmvOTOWMzYkMAoiIri8RbpS8) |
 
 
 
