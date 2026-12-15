@@ -156,6 +156,11 @@
 | 12.60-CL-13315662 | there's a curse in this version |
 | 12.61-CL-13498980 | [download](https://mega.nz/file/rvQBRJ7R#9C3lHzrXEeQ2uUW-ko3lnhXBD3oA1ECrm3mrhSXbDlk) |
 
+# Season 13
+| Build | Download links |
+| :--- | :--- |
+| 13.00-CL-13649278 | [download](https://mega.nz/file/KjAE1B7R#1oN__bBu_VZsjR1HLBWdhCd72N8X1OoZzrWAyM3kjGg) |
+
 
 
 
