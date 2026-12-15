@@ -153,6 +153,8 @@
 | 12.30-CL-12624643 | [download](https://mega.nz/file/XjgnkSRD#N4BPNxPBMQ_dljZiHkracN0-qgTiyjVVh6WMrjo-OfA) |
 | 12.40-CL-12837456 | [download](https://mega.nz/file/GuJhjYIR#cjQxCatwSMo6RJgOnVEX673hZpT9YPRmvBKmBgLTrb0) |
 | 12.50-CL-13137020 | [download](https://mega.nz/file/fi4kQYSR#VRPjFlVoXL95rTpVOdIMmvOTOWMzYkMAoiIri8RbpS8) |
+| 12.60-CL-13315662 | there's a curse in this version |
+| 12.61-CL-13498980 | [download](https://mega.nz/file/rvQBRJ7R#9C3lHzrXEeQ2uUW-ko3lnhXBD3oA1ECrm3mrhSXbDlk) |
 
 
 
