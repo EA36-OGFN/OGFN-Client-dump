@@ -160,6 +160,8 @@
 | Build | Download links |
 | :--- | :--- |
 | 13.00-CL-13649278 | [download](https://mega.nz/file/KjAE1B7R#1oN__bBu_VZsjR1HLBWdhCd72N8X1OoZzrWAyM3kjGg) |
+| 13.00-CL-13715544 | anyone who has this version dm me |
+| 13.20-CL-13777676 | [download](https://mega.nz/file/W7ZHmLhI#ZtmSyKFSecqAsTXnuaFcxRr6aaWZEcGFIP38Ory6Vso) |
 
 
 
