@@ -163,6 +163,8 @@
 | 13.00-CL-13715544 | anyone who has this version dm me |
 | 13.20-CL-13777676 | [download](https://mega.nz/file/W7ZHmLhI#ZtmSyKFSecqAsTXnuaFcxRr6aaWZEcGFIP38Ory6Vso) |
 | 13.30-CL-13884634 | [download](https://mega.nz/file/bvBTyAKD#xPkrbXo9lgNyJ-N01nZSoTacAlOyUUtEPMKhPphNwpc) |
+| 13.40-CL-14008768 | [download](https://mega.nz/file/frhQUTzb#tkjj6l8zPS3eY1OWlQDPca7g_CCDMNKCkODQ45YbQ0w) |
+
 
 
 
