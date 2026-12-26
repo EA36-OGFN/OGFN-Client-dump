@@ -180,6 +180,8 @@
 | Build | Download links |
 | :--- | :--- |
 | 15.00-CL-14835335 | [download](https://mega.nz/file/oDcGWSKD#7DEB2E1n7x5WFgd52ubH5Y-tHChkgIVSAZ_jt6q1yv8) |
+| 15.10-CL-14937640 | there's a curse in this version |
+| 15.10-CL-15014719 | [download](https://mega.nz/file/sTVVXbBY#nMC4PoKRjI4OxO5ypPka402wUcb840s-6lEAEJH0B-4) |
 
 
 
