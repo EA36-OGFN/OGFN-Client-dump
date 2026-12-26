@@ -176,8 +176,10 @@
 | 14.50-CL-14643651 | download |
 | 14.60-CL-14786821 | [download](https://mega.nz/file/fbQBQDgL#sKsGkUZDirF2YeC86tVMuPEMUCMgkofp-0oc0dRz6rk) |
 
-
-
+# Season 15
+| Build | Download links |
+| :--- | :--- |
+| 15.00-CL-14835335 | [download](https://mega.nz/file/oDcGWSKD#7DEB2E1n7x5WFgd52ubH5Y-tHChkgIVSAZ_jt6q1yv8) |
 
 
 
