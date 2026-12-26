@@ -173,6 +173,9 @@
 | 14.20-CL-14384759 | [download](https://mega.nz/file/3WghCZoB#9QaYFI9we4yBtU6tnDIHrij4-eTpztGmfcUb0sNJJGs) |
 | 14.30-CL-14456520 | [download](https://mega.nz/file/XfpGnCqB#CPhxVTiBTxXpEOZFb5XyqN0oxzQtQ-SRaM8sezKRl2E) |
 | 14.40-CL-14550713 | [download](https://mega.nz/file/bTBmEZ4b#olmAyZ8h0h6RoPB1WA1hFHQvpRMMoblIRNyVp1HkOdg) |
+| 14.50-CL-14643651 | download |
+| 14.60-CL-14786821 | [download](https://mega.nz/file/fbQBQDgL#sKsGkUZDirF2YeC86tVMuPEMUCMgkofp-0oc0dRz6rk) |
+
 
 
 
