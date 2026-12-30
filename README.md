@@ -187,6 +187,15 @@
 | 15.30-CL-15341163 | [download](https://mega.nz/file/gbMCgbxD#lN2DyTDWfgjnXBVQvM1bok4PDilHfy261iTDm1UijmE) |
 | 15.50-CL-15570449 | [download](https://mega.nz/file/JXkBzbSY#ML8WraT0dCQ9GV2Cmc1zAaasRe2vj7ACodgquvR3GPY) |
 
+# Season 16
+| Build | Download links |
+| :--- | :--- |
+| 16.00-CL-16054793 | there's a curse in this version |
+| 16.10-CL-15913292 | there's a curse in this version |
+| 16.20-CL-15987165 | there's a curse in this version |
+| 16.30-CL-16163563 | there's a curse in this version |
+
+
 
 
 Adding more builds soon
