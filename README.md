@@ -185,7 +185,7 @@
 | 15.20-CL-15070882 | [download](https://mega.nz/file/ZGEACLzY#vMbztOatp62QvEIX44ZTixhJYW33MDkeDhmiU7ORz8Y) |
 | 15.21-CL-15083856 | [download](https://mega.nz/file/kPMWkS7C#TWzrOFlXa4zLNGJ99JFjXTyl60xhw1pKHLbniLBHeb4) |
 | 15.30-CL-15341163 | [download](https://mega.nz/file/gbMCgbxD#lN2DyTDWfgjnXBVQvM1bok4PDilHfy261iTDm1UijmE) |
-| 15.50-CL-15570449 | [download](https://mega.nz/file/JXkBzbSY#ML8WraT0dCQ9GV2Cmc1zAaasRe2vj7ACodgquvR3GPY) |
+| 15.50-CL-15526472 | [download](https://mega.nz/file/JXkBzbSY#ML8WraT0dCQ9GV2Cmc1zAaasRe2vj7ACodgquvR3GPY) |
 
 # Season 16
 | Build | Download links |
